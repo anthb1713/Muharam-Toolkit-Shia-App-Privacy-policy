@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Shia Muharram Toolkit</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        :root {
+            --primary-color: #8B0000;
+            --secondary-color: #560d0d;
+            --accent-color: #c19a6b;
+            --light-bg: #f9f5f0;
+            --text-color: #333;
+            --text-light: #666;
+            --white: #ffffff;
+            --shadow: 0 10px 30px rgba(139, 0, 0, 0.08);
+            --gradient: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+        }
+        
+        body {
+            background-color: var(--light-bg);
+            color: var(--text-color);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background: var(--gradient);
+            color: var(--white);
+            padding: 1.8rem 0;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        .logo-icon {
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+        }
+        
+        .logo-text h1 {
+            font-size: 1.9rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+        
+        .logo-text p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            font-weight: 300;
+        }
+        
+        .back-btn {
+            background-color: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            color: var(--white);
+            padding: 12px 24px;
+            border-radius: 50px;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.1);
+            font-weight: 500;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .back-btn:hover {
+            background-color: rgba(255, 255, 255, 0.25);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+        }
+        
+        /* Main Content */
+        main {
+            padding: 4rem 0 3rem;
+        }
+        
+        .page-title {
+            text-align: center;
+            margin-bottom: 4rem;
+            position: relative;
+        }
+        
+        .page-title h1 {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            font-weight: 700;
+            letter-spacing: -1px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.05);
+        }
+        
+        .page-title p {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .page-title::after {
+            content: '';
+            position: absolute;
+            width: 120px;
+            height: 5px;
+            background: linear-gradient(to right, var(--accent-color), var(--primary-color));
+            bottom: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 3px;
+        }
+        
+        .content-card {
+            background-color: var(--white);
+            border-radius: 16px;
+            padding: 3.5rem;
+            box-shadow: var(--shadow);
+            margin-bottom: 2.5rem;
+            border: 1px solid rgba(139, 0, 0, 0.05);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .content-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gradient);
+        }
+        
+        .section {
+            margin-bottom: 3rem;
+            position: relative;
+        }
+        
+        .section:last-child {
+            margin-bottom: 0;
+        }
+        
+        .section-title {
+            color: var(--secondary-color);
+            font-size: 1.6rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 12px;
+            border-bottom: 2px solid rgba(139, 0, 0, 0.1);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 600;
+        }
+        
+        .section-title i {
+            color: var(--accent-color);
+            background: rgba(193, 154, 107, 0.1);
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .section-content {
+            color: var(--text-light);
+            font-size: 1.05rem;
+        }
+        
+        .section-content p {
+            margin-bottom: 1.2rem;
+        }
+        
+        .section-content ul, .section-content ol {
+            padding-left: 1.8rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .section-content li {
+            margin-bottom: 0.8rem;
+            position: relative;
+        }
+        
+        .section-content li:before {
+            content: '•';
+            color: var(--accent-color);
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+            font-size: 1.2rem;
+        }
+        
+        /* No Data Collection Highlight */
+        .no-data-section {
+            background: linear-gradient(135deg, rgba(139, 0, 0, 0.03), rgba(86, 13, 13, 0.03));
+            border-radius: 16px;
+            padding: 2.5rem;
+            margin: 2.5rem 0;
+            border: 2px solid rgba(139, 0, 0, 0.1);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .no-data-section::before {
+            content: '🔒';
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 3rem;
+            opacity: 0.1;
+        }
+        
+        .no-data-title {
+            color: var(--primary-color);
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+        
+        .no-data-title i {
+            color: var(--accent-color);
+            font-size: 2.5rem;
+        }
+        
+        .no-data-text {
+            font-size: 1.2rem;
+            color: var(--secondary-color);
+            max-width: 800px;
+            margin: 0 auto;
+            font-weight: 500;
+        }
+        
+        /* Feature Cards */
+        .feature-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 25px;
+            margin: 2.5rem 0;
+        }
+        
+        .feature-card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            border: 1px solid rgba(139, 0, 0, 0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(139, 0, 0, 0.1);
+        }
+        
+        .feature-icon {
+            background: var(--gradient);
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: white;
+            font-size: 1.8rem;
+        }
+        
+        .feature-card h3 {
+            color: var(--secondary-color);
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+        }
+        
+        /* Contact Section */
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 2rem;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            background: linear-gradient(135deg, rgba(139, 0, 0, 0.02), rgba(86, 13, 13, 0.02));
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid rgba(139, 0, 0, 0.08);
+            transition: transform 0.3s ease;
+        }
+        
+        .contact-item:hover {
+            transform: translateY(-3px);
+        }
+        
+        .contact-icon {
+            background: var(--gradient);
+            color: var(--white);
+            width: 60px;
+            height: 60px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+        
+        .contact-details h4 {
+            color: var(--secondary-color);
+            margin-bottom: 5px;
+            font-size: 1.2rem;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--gradient);
+            color: var(--white);
+            padding: 3rem 0 2rem;
+            margin-top: 4rem;
+        }
+        
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.5rem;
+        }
+        
+        .app-badge {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px 30px;
+            border-radius: 16px;
+            margin-bottom: 1.5rem;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .app-icon {
+            font-size: 3rem;
+            color: var(--accent-color);
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+        }
+        
+        .app-details h3 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+        
+        .copyright {
+            opacity: 0.8;
+            font-size: 0.95rem;
+            text-align: center;
+            margin-top: 1.5rem;
+        }
+        
+        /* Print Button */
+        .print-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--gradient);
+            color: white;
+            border: none;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            cursor: pointer;
+            box-shadow: 0 5px 20px rgba(139, 0, 0, 0.3);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            transition: all 0.3s ease;
+        }
+        
+        .print-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 25px rgba(139, 0, 0, 0.4);
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .page-title h1 {
+                font-size: 2.5rem;
+            }
+            
+            .content-card {
+                padding: 2.5rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 20px;
+                text-align: center;
+            }
+            
+            .page-title h1 {
+                font-size: 2.2rem;
+            }
+            
+            .content-card {
+                padding: 2rem;
+            }
+            
+            .section-title {
+                font-size: 1.4rem;
+            }
+            
+            .no-data-title {
+                font-size: 1.7rem;
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .feature-cards {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-info {
+                grid-template-columns: 1fr;
+            }
+            
+            .print-btn {
+                bottom: 20px;
+                right: 20px;
+                width: 55px;
+                height: 55px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .page-title h1 {
+                font-size: 1.9rem;
+            }
+            
+            .content-card {
+                padding: 1.5rem;
+            }
+            
+            .no-data-section {
+                padding: 1.8rem;
+            }
+            
+            .logo-text h1 {
+                font-size: 1.6rem;
+            }
+            
+            .app-badge {
+                flex-direction: column;
+                text-align: center;
+                gap: 15px;
+            }
+        }
+        
+        /* Animation */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .content-card {
+            animation: fadeIn 0.6s ease-out;
+        }
+        
+        /* Print Styles */
+        @media print {
+            header, footer, .back-btn, .print-btn {
+                display: none;
+            }
+            
+            body {
+                background-color: white;
+                padding: 0;
+            }
+            
+            .content-card {
+                box-shadow: none;
+                border: 1px solid #ddd;
+                padding: 0;
+            }
+            
+            .no-data-section {
+                border: 2px solid #000;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="#" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-hands-praying"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>Shia Muharram Toolkit</h1>
+                        <p>Your Companion for Muharram Observance</p>
+                    </div>
+                </a>
+                <a href="https://play.google.com/store/apps/details?id=com.shiamuharram.toolkit" class="back-btn">
+                    <i class="fas fa-arrow-left"></i> Back to App
+                </a>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <div class="page-title">
+                <h1>Privacy Policy</h1>
+                <p>Your privacy is our priority. This policy explains how we handle your information.</p>
+                <p class="date">Last Updated: <span id="currentDate"></span></p>
+            </div>
+            
+            <div class="content-card">
+                <!-- Important Notice Section -->
+                <div class="no-data-section">
+                    <h2 class="no-data-title">
+                        <i class="fas fa-shield-alt"></i> 
+                        <span>NO DATA COLLECTION</span>
+                    </h2>
+                    <p class="no-data-text">
+                        Shia Muharram Toolkit <strong>does NOT collect, store, or share any personal information</strong> from users. 
+                        We respect your privacy and designed this app with complete privacy in mind.
+                    </p>
+                </div>
+                
+                <!-- Introduction Section -->
+                <div class="section">
+                    <h2 class="section-title">
+                        <i class="fas fa-info-circle"></i> Introduction
+                    </h2>
+                    <div class="section-content">
+                        <p>Welcome to the <strong>Shia Muharram Toolkit</strong> mobile application ("App"). This Privacy Policy explains our commitment to protecting your privacy and how we handle your information when you use our App.</p>
+                        <p>We believe in complete transparency, so we want to make it absolutely clear that we do not collect any personal data from our users.</p>
+                    </div>
+                </div>
+                
+                <!-- Data Collection Section -->
+                <div class="section">
+                    <h2 class="section-title">
+                        <i class="fas fa-database"></i> Information We Collect
+                    </h2>
+                    <div class="section-content">
+                        <p><strong>Answer: Absolutely None</strong></p>
+                        <p>Our App is designed to work entirely without collecting any personal information. Specifically, we do not:</p>
+                        <ul>
+                            <li>Collect names, email addresses, or contact information</li>
+                            <li>Track your location or device information</li>
+                            <li>Access your photos, contacts, files, or messages</li>
+                            <li>Monitor your app usage patterns or analytics</li>
+                            <li>Use cookies, tracking pixels, or similar technologies</li>
+                            <li>Share any data with third parties (because we have no data to share)</li>
+                        </ul>
+                        
+                        <div class="feature-cards">
+                            <div class="feature-card">
+                                <div class="feature-icon">
+                                    <i class="fas fa-user-slash"></i>
+                                </div>
+                                <h3>No Personal Data</h3>
+                                <p>We don't ask for or store any personal information</p>
+                            </div>
+                            
+                            <div class="feature-card">
+                                <div class="feature-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <h3>No Analytics</h3>
+                                <p>We don't track how you use the app</p>
+                            </div>
+                            
+                            <div class="feature-card">
+                                <div class="feature-icon">
+                                    <i class="fas fa-share-alt"></i>
+                                </div>
+                                <h3>No Third-Party Sharing</h3>
+                                <p>We don't share data because we have none</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Local Storage Section -->
+                <div class="section">
+                    <h2 class="section-title">
+                        <i class="fas fa-mobile-alt"></i> Local Device Storage
+                    </h2>
+                    <div class="section-content">
+                        <p>The App may save certain preferences (like theme settings or bookmarks) directly on your device. This data:</p>
+                        <ul>
+                            <li>Is stored <strong>ONLY on your device</strong> (local storage)</li>
+                            <li>Is <strong>NOT transmitted</strong> to any server or cloud</li>
+                            <li>Is <strong>NOT accessible</strong> to us, the developers</li>
+                            <li>Is <strong>automatically deleted</strong> when you uninstall the App</li>
+                            <li>Remains <strong>private to your device</strong> only</li>
+                        </ul>
+                        <p>This is similar to how a notepad app works - everything stays on your device.</p>
+                    </div>
+                </div>
+                
+                <!-- App Permissions Section -->
+                <div class="section">
+                    <h2 class="section-title">
+                        <i class="fas fa-key"></i> App Permissions
+                    </h2>
+                    <div class="section-content">
+                        <p>If the App requests any permissions (like notifications), these are only for:</p>
+                        <ul>
+                            <li>Essential app functionality (like prayer time alerts)</li>
+                            <li>Enhancing user experience</li>
+                            <li>Providing features you explicitly enable</li>
+                        </ul>
+                        <p>Even with permissions granted, <strong>we do not use them to collect data</strong>. Permissions are used only for their stated purpose within the App.</p>
+                    </div>
+                </div>
+                
+                <!-- Third-Party Services Section -->
+                <div class="section">
+                    <h2 class="section-title">
+                        <i class="fas fa-external-link-alt"></i> Third-Party Services
+                    </h2>
+                    <div class="section-content">
+                        <p>The App uses minimal third-party services:</p>
+                        <ul>
+                            <li><strong>Google Play Store</strong> - Only for app distribution and updates</li>
+                            <li><strong>Device operating system</strong> - For basic functionality</li>
+                        </ul>
+                        <p>We do not integrate with advertising networks, analytics platforms, or data collection services.</p>
+                    </div>
+                </div>
+                
+                <!-- Children's Privacy Section -->
+                <div class="section">
+                    <h2 class="section-title">
+                        <i class="fas fa-child"></i> Children's Privacy
+                    </h2>
+                    <div class="section-content">
+                        <p>Our App is suitable for users of all ages. Since we don't collect any data, we naturally comply with all children's privacy regulations.</p>
+                        <p>Parents can feel confident that their children can use this App without any privacy concerns.</p>
+                    </div>
+                </div>
+                
+                <!-- Your Rights Section -->
+                <div class="section">
+                    <h2 class="section-title">
+                        <i class="fas fa-user-check"></i> Your Privacy Rights
+                    </h2>
+                    <div class="section-content">
+                        <p>Since we don't collect any data, you don't need to worry about:</p>
+                        <ul>
+                            <li>Requesting access to your data (we have none)</li>
+                            <li>Asking us to delete your data (we have nothing to delete)</li>
+                            <li>Opting out of data collection (it's already off by design)</li>
+                            <li>Data portability requests (no data to transfer)</li>
+                        </ul>
+                        <p>Your privacy is protected by design, not by policy alone.</p>
+                    </div>
+                </div>
+                
+                <!-- Changes to Policy Section -->
+                <div class="section">
+                    <h2 class="section-title">
+                        <i class="fas fa-sync-alt"></i> Changes to This Policy
+                    </h2>
+                    <div class="section-content">
+                        <p>We may update this privacy policy to comply with app store requirements or regulations. If we ever make changes, we will update the "Last Updated" date at the top of this page.</p>
+                        <p><strong>Important:</strong> Even if this policy wording changes, our commitment to not collecting data will remain unchanged.</p>
+                    </div>
+                </div>
+                
+                <!-- Contact Us Section -->
+                <div class="section">
+                    <h2 class="section-title">
+                        <i class="fas fa-envelope"></i> Contact Us
+                    </h2>
+                    <div class="section-content">
+                        <p>If you have any questions about this Privacy Policy, you can contact us:</p>
+                        
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Email</h4>
+                                    <p>privacy@shiamuharramtoolkit.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-globe"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Website</h4>
+                                    <p>www.shiamuharramtoolkit.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-mobile-alt"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>App Support</h4>
+                                    <p>Through Google Play Store</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <p style="margin-top: 20px; font-style: italic; color: var(--primary-color);">
+                            <i class="fas fa-info-circle"></i> Note: Since we don't collect data, we cannot respond to data-related requests, but we're happy to answer any questions about our privacy approach.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Footer Section -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="app-badge">
+                    <div class="app-icon">
+                        <i class="fas fa-hands-praying"></i>
+                    </div>
+                    <div class="app-details">
+                        <h3>Shia Muharram Toolkit</h3>
+                        <p>Available on Google Play Store</p>
+                    </div>
+                </div>
+                
+                <p>A privacy-focused app for Muharram observance, prayers, and religious resources.</p>
+                
+                <div class="copyright">
+                    <p>&copy; <span id="currentYear"></span> Shia Muharram Toolkit. All rights reserved.</p>
+                    <p>This privacy policy applies only to our mobile application.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Print Button -->
+    <button class="print-btn" title="Print Privacy Policy">
+        <i class="fas fa-print"></i>
+    </button>
+    
+    <script>
+        // Set current date
+        const currentDate = new Date().toLocaleDateString('en-US', {
+            year: 'numeric',
+            month: 'long',
+            day: 'numeric'
+        });
+        document.getElementById('currentDate').textContent = currentDate;
+        
+        // Set current year
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+        
+        // Print functionality
+        document.querySelector('.print-btn').addEventListener('click', function() {
+            window.print();
+        });
+        
+        // Add smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Add animation to sections on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        // Observe all sections
+        document.querySelectorAll('.section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(20px)';
+            section.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            observer.observe(section);
+        });
+        
+        // Back button functionality
+        document.querySelector('.back-btn').addEventListener('click', function(e) {
+            e.preventDefault();
+            alert('Returning to Shia Muharram Toolkit app...');
+            // In a real scenario, this would link back to your app
+            // window.location.href = 'shiamuharramtoolkit://home';
+        });
+        
+        // Logo click functionality
+        document.querySelector('.logo').addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+</body>
+</html>
